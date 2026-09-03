@@ -1,0 +1,57 @@
+# Local environments and dependencies
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+frontend/node_modules/
+**/node_modules/
+
+# Environment files and credentials (examples remain versioned)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+**/.fyers_access_token
+**/*credentials*
+**/*secret*
+**/*token*
+
+# Local databases and runtime state
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Build, cache, test, log, and generated output
+frontend/dist/
+**/dist/
+build/
+**/build/
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+**/.mypy_cache/
+.ruff_cache/
+**/.ruff_cache/
+.coverage
+coverage/
+htmlcov/
+test-results/
+reports/
+outputs/
+tmp/
+temp/
+*.log
+*.pid
+.DS_Store
+Thumbs.db
